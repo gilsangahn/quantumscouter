@@ -26,3 +26,5 @@ RUN pip3 install pennylane pennylane-lightning[gpu] \
 ENV JAX_ENABLE_X64=1
 
 WORKDIR /workspace
+
+RUN ln -sf /usr/bin/python3 /usr/bin/python
