@@ -139,7 +139,7 @@ def save_dataset(X, Y, path="dataset"):
 
 if __name__ == "__main__":
     N_SAMPLES = 500       # Sample size for validation
-    NUM_ROUNDS = 4        # 4 Rounds
+    NUM_ROUNDS = 5        # 5 Rounds
     DIFFERENCE = (0x0000, 0x0040) # Input difference for Feistel property
     SAVE_PATH = "dataset"
 
