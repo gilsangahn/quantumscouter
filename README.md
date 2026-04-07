@@ -9,6 +9,7 @@ QuantumScouter is a novel framework that utilizes **Deep Reinforcement Learning 
 - **Model A (Baseline)**: **Quantum CNN (QCNN)** based on Supervised Entanglement Learning (SEL).
 - **Model B (SEL + RL)**: A hybrid approach combining **RL** with Transfer Learning from **SEL**.
 - **Model C (Pure RL)**: A **Pure RL** approach training from scratch without transfer learning.
+- **Classical Model (Classical Baseline)**: Scaled-down Gohr's ResNet (CRYPTO 2019).
 - **Generalization Tests**: Experiments on **Parity** and **Iris** datasets to verify versatility.
 
 ---
@@ -31,13 +32,14 @@ QuantumScouter is a novel framework that utilizes **Deep Reinforcement Learning 
 │   ├── model_c_execution_rl.ipynb
 │   ├── parity_definition.ipynb
 │   ├── parity_execution.ipynb
-│   ├── iris_definition.ipynb                   
-│   └── iris_execution.ipynb
+│   ├── iris_definition.ipynb
+│   ├── iris_execution.ipynb                 
+│   └── classical_model_execution.ipynb
 └── evaluation/
 │   └── qs_evaluation_model_c.ipynb
 │   └── qs_evaluation_model_b.ipynb  
 │   └── qs_evaluation_parity.ipynb
-    └── qs_evaluation_iris.ipynb            
+    └── qs_evaluation_iris.ipynb              
 ```
 ---
 
