@@ -1,12 +1,11 @@
 # QuantumScouter
 
-[![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs11128--026--05081--9-blue)](https://doi.org/10.1007/s11128-026-05081-9)
+[![DOI](https://img.shields.io/badge/DOI-10.1145%2F3839338.3857245-blue)](https://doi.org/10.1145/3839338.3857245)
 ![Journal](https://img.shields.io/badge/Conference-ACM_PQQS_2026-orange)
 
 ![Submitted](https://img.shields.io/badge/Submitted-13_July_2026-blue)
 ![Accepted](https://img.shields.io/badge/Accepted-18_September_2026-green)
 ![Published](https://img.shields.io/badge/Published-2_November_2026-orange)
-
 
 This repository contains the source code and datasets for the paper:  
     **"QuantumScouter: Reinforcement Learning-Based Optimization of Variational
